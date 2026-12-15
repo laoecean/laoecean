@@ -6,10 +6,10 @@
 I enjoy exploring everything!
 
 ### Areas of Interest
-⚙️ Industrial Automation & Control Systems
-🤖 Robotics & Intelligent Systems
-🔌 Embedded Systems & IoT
-💻 Software Development
+- ⚙️ Industrial Automation & Control Systems
+- 🤖 Robotics & Intelligent Systems
+- 🔌 Embedded Systems & IoT
+- 💻 Software Development
 
 ### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
