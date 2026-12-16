@@ -1,21 +1,15 @@
 
 # Hi, I'm Laudi!
 
----
-
 <p align="center">
   <img src="Laoecean-banner.png" width="100%" />
 </p>
-
----
 
 ## About Me
 
 - 🎓 D4 Mechatronics Engineering Student at Politeknik ATMI Surakarta
 - ⚙️ Interested in industrial automation, robotics, and emberdded systems.
 - 💻 Working with Python, C++, and Microcontrollers
-
----
 
 ## Tech Stack
 
@@ -37,8 +31,6 @@
   <img src="https://img.shields.io/badge/RoboDK-444444?style=flat-square" />
   <img src="https://img.shields.io/badge/SOLIDWORKS%20Electrical-DA291C?style=flat-square" />
 </p>
-
----
 
 ## Connect With Me
 
