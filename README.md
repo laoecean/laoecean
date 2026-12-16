@@ -4,7 +4,7 @@
 ---
 
 <p align="center">
-  <img src="assets/laudi-banner.png" width="100%" />
+  <img src="Laoecean-banner.png" width="100%" />
 </p>
 
 ---
